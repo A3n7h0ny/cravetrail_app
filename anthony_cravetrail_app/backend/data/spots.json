@@ -1,0 +1,62 @@
+[
+  {
+    "id": "spot-1",
+    "name": "Kota Corner",
+    "category": "Street Food",
+    "neighborhood": "Hatfield",
+    "price_range": "R45 - R75",
+    "rating": 4.8,
+    "vibe": "Quick Bite",
+    "notes": "Crispy chips, toasted loaf, cheese, polony, and house atchar made fresh to order.",
+    "saved": true,
+    "visited": true
+  },
+  {
+    "id": "spot-2",
+    "name": "Roast & Crumb",
+    "category": "Coffee",
+    "neighborhood": "Brooklyn",
+    "price_range": "R35 - R65",
+    "rating": 4.9,
+    "vibe": "Study Spot",
+    "notes": "Smooth flat whites, warm almond croissants, and sunlit tables with power outlets.",
+    "saved": true,
+    "visited": true
+  },
+  {
+    "id": "spot-3",
+    "name": "Market Yard Tacos",
+    "category": "Markets",
+    "neighborhood": "Hazelwood",
+    "price_range": "R60 - R95",
+    "rating": 4.7,
+    "vibe": "Weekend Market",
+    "notes": "Charred corn tortillas, slow-braised fillings, pickled onion, and fresh lime salsa.",
+    "saved": false,
+    "visited": false
+  },
+  {
+    "id": "spot-4",
+    "name": "Velvet Pour Espresso",
+    "category": "Coffee",
+    "neighborhood": "Menlyn",
+    "price_range": "R38 - R60",
+    "rating": 4.6,
+    "vibe": "Grab & Go",
+    "notes": "Single-origin cortados and iced vanilla lattes ideal between errands.",
+    "saved": false,
+    "visited": false
+  },
+  {
+    "id": "spot-5",
+    "name": "Smoky Grill & Roll",
+    "category": "Street Food",
+    "neighborhood": "Sunnyside",
+    "price_range": "R50 - R85",
+    "rating": 4.5,
+    "vibe": "Late Bites",
+    "notes": "Flame-grilled wraps, creamy garlic sauce, and smoky chili oil.",
+    "saved": true,
+    "visited": false
+  }
+]
